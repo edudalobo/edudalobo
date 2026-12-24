@@ -1,3 +1,4 @@
+```html
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=78B7AD&height=100&section=footer" alt="Onda verde-água">
 </p>
@@ -9,13 +10,13 @@
 <p align="center">
   <strong>🎀 Estudante de Desenvolvimento de Sistemas</strong>
   <br>
-  <span>💻 Interessada em Front-end e Design UX/UI</span>
+  <span>📊 Interessada em Análise de Dados e Business Intelligence</span>
 </p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/CREATIVITY-FF69B4?style=for-the-badge&logoColor=white" alt="Criatividade">
-  <img src="https://img.shields.io/badge/TECHNOLOGY-FF1493?style=for-the-badge&logoColor=white" alt="Tecnologia">
-  <img src="https://img.shields.io/badge/DESIGN-78B7AD?style=for-the-badge&logoColor=white" alt="Design">
+  <img src="https://img.shields.io/badge/DATA%20ANALYSIS-FF1493?style=for-the-badge&logoColor=white" alt="Análise de Dados">
+  <img src="https://img.shields.io/badge/TECHNOLOGY-78B7AD?style=for-the-badge&logoColor=white" alt="Tecnologia">
 </p>
 
 ---
@@ -24,55 +25,13 @@
 
 ### 🌺 Sobre mim
 
-Sou estudante de **Desenvolvimento de Sistemas**, apaixonada pela combinação entre tecnologia, criatividade e design.
+Sou estudante de **Desenvolvimento de Sistemas**, interessada pela tecnologia e pelo potencial dos dados na compreensão de cenários e na resolução de problemas.
 
-Tenho interesse em **desenvolvimento Front-end e Design UX/UI** e quero aprender a criar interfaces que sejam não apenas bonitas, mas também intuitivas, funcionais e acessíveis.
+Atualmente, estou direcionando meus estudos para **Análise de Dados e Business Intelligence**, buscando desenvolver habilidades para coletar, organizar, analisar e transformar dados em informações que apoiem a tomada de decisões.
 
-- 🎀 Explorando o universo do desenvolvimento web.
-- 🖥️ Aprendendo a transformar ideias em interfaces.
-- 🎨 Interessada em design, usabilidade e experiência do usuário.
-- 🌱 Sempre buscando aprender algo novo.
+- 🎀 Explorando o universo da análise e visualização de dados.
+- 📊 Desenvolvendo minha lógica e capacidade analítica.
+- 💻 Aprendendo SQL e conceitos de programação.
+- 🌱 Interessada em descobrir padrões, interpretar informações e gerar insights por meio dos dados.
 
-<br clear="right"/>
-
----
-
-
-### Tecnologias e ferramentas
-
-<p align="left">
-  <img src="https://img.shields.io/badge/HTML-78B7AD?style=for-the-badge" alt="HTML5">
-  <img src="https://img.shields.io/badge/CSS-FF1493?style=for-the-badge" alt="CSS3">
-  <img src="https://img.shields.io/badge/JavaScript-FF69B4?style=for-the-badge" alt="JavaScript">
-  <img src="https://img.shields.io/badge/Java-78B7AD?style=for-the-badge" alt="Java">
-  <img src="https://img.shields.io/badge/MySQL-FF1493?style=for-the-badge" alt="MySQL">
-  <img src="https://img.shields.io/badge/Git-FF69B4?style=for-the-badge" alt="Git">
-  <img src="https://img.shields.io/badge/GitHub-78B7AD?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
-</p>
-
-
-### 🎯 Meus objetivos
-
-- 💗 Fortalecer minha lógica de programação.
-- 🎀 Desenvolver projetos para meu portfólio.
-- 🖌️ Aprofundar meus conhecimentos em UI Design e UX.
-- 💻 Evoluir minhas habilidades em Front-end.
-- ✨ Criar experiências digitais que unam beleza e funcionalidade.
-
----
-
-### 💌 Vamos nos conectar?
-
-<p align="center">
-  <a href="https://github.com/SEU-USUARIO">
-    <img src="https://img.shields.io/badge/MEU_GITHUB-FF69B4?style=for-the-badge&logo=github&logoColor=white" alt="Meu GitHub">
-  </a>
-</p>
-
-<p align="center">
-  <i>♡ Transformando criatividade em código, e ideias em experiências. ♡</i>
-</p>
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=78B7AD&height=100&section=footer" alt="Onda verde-água">
-</p>
+<br clear="right"/
