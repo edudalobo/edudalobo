@@ -21,7 +21,7 @@
 ---
 
 <img align="right" width="152" src="https://media3.giphy.com/media/v1.Y2lkPTZjMDliOTUyenU0YWdraW4wNXhqZ3dtbm10ZHA2bmloem5xcmRwNnB4em95enRrdSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/RBLyUtigywgrm/giphy.gif" alt="GIF decorativo">
-### 🌺 Sobre mim
+🌺 Sobre mim
 
 Sou estudante de **Desenvolvimento de Sistemas**, interessada pela tecnologia e pelo potencial dos dados na compreensão de cenários e na resolução de problemas.
 
