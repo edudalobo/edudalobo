@@ -1,5 +1,4 @@
-```html
-<p align="center">
+ <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=78B7AD&height=100&section=footer" alt="Onda verde-água">
 </p>
 
@@ -21,8 +20,7 @@
 
 ---
 
-<img align="right" width="152" src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExNTVrcGdzb2lpbTdjeTd1NzlsejhjY2diOGE5Ymphd2F0ODcyajFjcCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/RBLyUtigywgrm/giphy.gif">
-
+<img align="right" width="152" src="https://media3.giphy.com/media/v1.Y2lkPTZjMDliOTUyenU0YWdraW4wNXhqZ3dtbm10ZHA2bmloem5xcmRwNnB4em95enRrdSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/RBLyUtigywgrm/giphy.gif" alt="GIF decorativo">
 ### 🌺 Sobre mim
 
 Sou estudante de **Desenvolvimento de Sistemas**, interessada pela tecnologia e pelo potencial dos dados na compreensão de cenários e na resolução de problemas.
@@ -34,4 +32,44 @@ Atualmente, estou direcionando meus estudos para **Análise de Dados e Business 
 - 💻 Aprendendo SQL e conceitos de programação.
 - 🌱 Interessada em descobrir padrões, interpretar informações e gerar insights por meio dos dados.
 
-<br clear="right"/
+<br clear="right"/>
+
+---
+
+### Tecnologias e ferramentas
+
+<p align="left">
+  <img src="https://img.shields.io/badge/HTML-78B7AD?style=for-the-badge" alt="HTML5">
+  <img src="https://img.shields.io/badge/CSS-FF1493?style=for-the-badge" alt="CSS3">
+  <img src="https://img.shields.io/badge/JavaScript-FF69B4?style=for-the-badge" alt="JavaScript">
+  <img src="https://img.shields.io/badge/Java-78B7AD?style=for-the-badge" alt="Java">
+  <img src="https://img.shields.io/badge/MySQL-FF1493?style=for-the-badge" alt="MySQL">
+  <img src="https://img.shields.io/badge/Git-FF69B4?style=for-the-badge" alt="Git">
+  <img src="https://img.shields.io/badge/GitHub-78B7AD?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
+</p>
+
+### 🎯 Meus objetivos
+
+- 💗 Aprimorar meus conhecimentos em SQL e manipulação de dados.
+- 🎀 Desenvolver projetos práticos de Análise de Dados.
+- 📊 Aprender ferramentas de visualização e construção de dashboards.
+- 💻 Aprofundar meus conhecimentos em Python e análise de dados.
+- ✨ Transformar dados em insights que contribuam para decisões mais estratégicas.
+
+---
+
+### 💌 Vamos nos conectar?
+
+<p align="center">
+  <a href="https://github.com/SEU-USUARIO">
+    <img src="https://img.shields.io/badge/MEU_GITHUB-FF69B4?style=for-the-badge&logo=github&logoColor=white" alt="Meu GitHub">
+  </a>
+</p>
+
+<p align="center">
+  <i>♡ Transformando dados em conhecimento, e informações em possibilidades. ♡</i>
+</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=78B7AD&height=100&section=footer" alt="Onda verde-água">
+</p>
